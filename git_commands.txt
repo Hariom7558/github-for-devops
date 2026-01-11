@@ -1,0 +1,10 @@
+ git status
+   4 git init
+   5 git status
+   6 git add testing.py
+   7 clear
+   8 git status
+   9 git commit -m"added testing files"
+  10 clear
+  11 git status
+  12 clear
